@@ -1,0 +1,27 @@
+michiquillareact/
+├── node_modules/
+├── public/
+│   ├── index.html
+│   └── img/                    ← Copia aquí TODAS tus imágenes
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx          ← Cambiado de .js a .jsx
+│   │   ├── Carousel.jsx        ← Cambiado de .js a .jsx
+│   │   ├── ProductSection.jsx  ← Cambiado de .js a .jsx
+│   │   ├── SizesSection.jsx    ← Cambiado de .js a .jsx
+│   │   ├── SizePopup.jsx       ← Cambiado de .js a .jsx
+│   │   ├── GallerySection.jsx  ← Cambiado de .js a .jsx
+│   │   ├── BenefitsSection.jsx ← Cambiado de .js a .jsx
+│   │   ├── MapSection.jsx      ← Cambiado de .js a .jsx
+│   │   ├── WhatsAppButton.jsx  ← Cambiado de .js a .jsx
+│   │   ├── Footer.jsx          ← Cambiado de .js a .jsx
+│   │   └── ContactPopup.jsx    ← Cambiado de .js a .jsx
+│   ├── styles/
+│   │   └── App.css             ← Pega aquí TODO tu CSS original
+│   ├── hooks/
+│   │   └── useDarkMode.js      ← Este puede quedarse como .js
+│   ├── App.jsx                 ← Cambiado de .js a .jsx
+│   └── index.jsx               ← Cambiado de .js a .jsx
+├── package.json
+├── vite.config.js
+└── package-lock.json
